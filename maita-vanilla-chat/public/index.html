@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maita — психологический ассистент (RU/EN)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <div class="app" role="application" aria-label="Maita chat">
+    <header class="topbar">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">🧠</div>
+        <div class="brand-text">
+          <div class="brand-title">Maita</div>
+          <div class="brand-subtitle">
+            Supportive assistant • RU/EN • <span id="statusText">online</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button id="newChatBtn" class="btn btn-ghost" type="button">Новый чат</button>
+        <button id="exportBtn" class="btn btn-ghost" type="button">Экспорт</button>
+      </div>
+    </header>
+
+    <main class="chat">
+      <div id="messages" class="messages" aria-live="polite"></div>
+      <div class="fade-bottom" aria-hidden="true"></div>
+    </main>
+
+    <section class="composer">
+      <div class="chips" id="chips" aria-label="Quick prompts">
+        <button class="chip" data-text="Мне тревожно и хочется понять почему." type="button">Тревога</button>
+        <button class="chip" data-text="I feel overwhelmed and I don't know where to start." type="button">Overwhelmed</button>
+        <button class="chip" data-text="Помоги мягко переосмыслить негативную мысль." type="button">Рефрейм</button>
+        <button class="chip" data-text="Can we make a small plan for today to feel a bit better?" type="button">Small plan</button>
+      </div>
+
+      <div class="input-row">
+        <textarea id="input" rows="1" placeholder="Напишите сообщение… / Write a message…"></textarea>
+        <button id="sendBtn" class="btn btn-primary" type="button" title="Send (Enter)">
+          Отправить
+        </button>
+      </div>
+
+      <div id="note" class="note">
+        Я не врач и не заменяю терапию. Если есть риск причинить себе/другим вред — обратитесь в экстренные службы.
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
